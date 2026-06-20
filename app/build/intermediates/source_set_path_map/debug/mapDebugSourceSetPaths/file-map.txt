@@ -1,0 +1,7 @@
+cu.programador.imagenesmedia.app-pngs-0 /mnt/c/Users/Administrador/Documents/mawa/ImagenesMediaAndroid/app/build/generated/res/pngs/debug
+cu.programador.imagenesmedia.app-resValues-1 /mnt/c/Users/Administrador/Documents/mawa/ImagenesMediaAndroid/app/build/generated/res/resValues/debug
+cu.programador.imagenesmedia.app-packageDebugResources-2 /mnt/c/Users/Administrador/Documents/mawa/ImagenesMediaAndroid/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+cu.programador.imagenesmedia.app-packageDebugResources-3 /mnt/c/Users/Administrador/Documents/mawa/ImagenesMediaAndroid/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+cu.programador.imagenesmedia.app-debug-4 /mnt/c/Users/Administrador/Documents/mawa/ImagenesMediaAndroid/app/build/intermediates/merged_res/debug/mergeDebugResources
+cu.programador.imagenesmedia.app-debug-5 /mnt/c/Users/Administrador/Documents/mawa/ImagenesMediaAndroid/app/src/debug/res
+cu.programador.imagenesmedia.app-main-6 /mnt/c/Users/Administrador/Documents/mawa/ImagenesMediaAndroid/app/src/main/res

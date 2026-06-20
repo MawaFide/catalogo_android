@@ -1,0 +1,7 @@
+#Sat Jun 20 10:17:26 CDT 2026
+base.1=/mnt/c/Users/Administrador/Documents/mawa/ImagenesMediaAndroid/app/build/intermediates/dex/debug/mergeProjectDexDebug/11/classes.dex
+path.1=11/classes.dex
+base.0=/mnt/c/Users/Administrador/Documents/mawa/ImagenesMediaAndroid/app/build/intermediates/dex/debug/mergeProjectDexDebug/0/classes.dex
+renamed.1=classes2.dex
+renamed.0=classes.dex
+path.0=0/classes.dex

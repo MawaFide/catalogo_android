@@ -1,0 +1,83 @@
+{
+    "logs": [
+        {
+            "outputFile": "/root/.gradle/daemon/8.10.2/cu.programador.imagenesmedia.app-mergeDebugResources-2:/values/values.xml",
+            "map": [
+                {
+                    "source": "/mnt/c/Users/Administrador/Documents/mawa/ImagenesMediaAndroid/app/src/main/res/values/strings.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endColumns": "54",
+                        "endOffsets": "66"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "54",
+                        "endOffsets": "105"
+                    }
+                },
+                {
+                    "source": "/mnt/c/Users/Administrador/Documents/mawa/ImagenesMediaAndroid/app/src/main/res/values/styles.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endLines": "4",
+                        "endColumns": "12",
+                        "endOffsets": "216"
+                    },
+                    "to": {
+                        "startLines": "3",
+                        "startColumns": "4",
+                        "startOffsets": "110",
+                        "endLines": "6",
+                        "endColumns": "12",
+                        "endOffsets": "310"
+                    }
+                }
+            ]
+        },
+        {
+            "outputFile": "cu.programador.imagenesmedia.app-mergeDebugResources-2:/values/values.xml",
+            "map": [
+                {
+                    "source": "/mnt/c/Users/Administrador/Documents/mawa/ImagenesMediaAndroid/app/src/main/res/values/strings.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endColumns": "53",
+                        "endOffsets": "65"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "53",
+                        "endOffsets": "104"
+                    }
+                },
+                {
+                    "source": "/mnt/c/Users/Administrador/Documents/mawa/ImagenesMediaAndroid/app/src/main/res/values/styles.xml",
+                    "from": {
+                        "startLines": "-1",
+                        "startColumns": "-1",
+                        "startOffsets": "-1"
+                    },
+                    "to": {
+                        "startLines": "3",
+                        "startColumns": "4",
+                        "startOffsets": "109",
+                        "endLines": "6",
+                        "endColumns": "12",
+                        "endOffsets": "309"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,6 @@
+cu.programador.imagenesmedia:style/AppTheme = 0x7f040000
+cu.programador.imagenesmedia:mipmap/ic_launcher_round = 0x7f020001
+cu.programador.imagenesmedia:string/app_name = 0x7f030000
+cu.programador.imagenesmedia:mipmap/ic_launcher = 0x7f020000
+cu.programador.imagenesmedia:drawable/ic_catalogo_express = 0x7f010001
+cu.programador.imagenesmedia:drawable/adaptive_icon_background = 0x7f010000

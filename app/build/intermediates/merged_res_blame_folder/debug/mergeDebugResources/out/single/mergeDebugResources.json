@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "cu.programador.imagenesmedia.app-debug-4:/drawable_adaptive_icon_background.xml.flat",
+        "source": "cu.programador.imagenesmedia.app-main-6:/drawable/adaptive_icon_background.xml"
+    },
+    {
+        "merged": "cu.programador.imagenesmedia.app-debug-4:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "cu.programador.imagenesmedia.app-main-6:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "cu.programador.imagenesmedia.app-debug-4:/drawable_ic_catalogo_express.xml.flat",
+        "source": "cu.programador.imagenesmedia.app-main-6:/drawable/ic_catalogo_express.xml"
+    },
+    {
+        "merged": "cu.programador.imagenesmedia.app-debug-4:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "cu.programador.imagenesmedia.app-main-6:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    }
+]
